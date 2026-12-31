@@ -1,0 +1,6 @@
+{
+  "name": "Bangladesh Bus Simulator",
+  "description": "A modular 3D Bangladeshi bus simulation foundation built with Babylon.js, React, and TypeScript, featuring GLB/glTF asset loading and a proving ground test environment.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
